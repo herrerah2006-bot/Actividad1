@@ -9,7 +9,7 @@ public class MedicoController {
 
     private final MedicoRepository repository;
 
-    // Inyección de dependencia a través del constructor
+    
     public MedicoController(MedicoRepository repository) {
         this.repository = repository;
     }

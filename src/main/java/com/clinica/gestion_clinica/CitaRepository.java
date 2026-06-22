@@ -5,5 +5,5 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface CitaRepository extends JpaRepository<Cita, Long> {
-    // La interfaz no necesita cuerpo, Spring genera el CRUD automáticamente.
+
 }
